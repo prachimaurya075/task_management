@@ -1,0 +1,14 @@
+/* This directive injects Tailwind's base styles and any base styles registered by plugins.
+  This includes things like CSS resets to normalize styles across browsers.
+*/
+@tailwind base;
+
+/* This directive injects Tailwind's component classes and any component classes
+  registered by plugins.
+*/
+@tailwind components;
+
+/* This directive injects Tailwind's utility classes and any utility classes
+  registered by plugins.
+*/
+@tailwind utilities;
